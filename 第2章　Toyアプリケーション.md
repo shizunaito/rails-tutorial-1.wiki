@@ -11,4 +11,12 @@
 （`git push heroku hogehoge:master`でブランチからデプロイできる）
 
 ## ユーザーのモデル設計
+- Users　：　テーブル
+- id,name,email　：　テーブルのカラム
+
 ![Users](https://github.com/shizunaito/rails-tutorial/wiki/images/Userstable.png)
+
+## マイクロポストのモデル設計
+user_id　：　マイクロポストとユーザーを関連づける役割
+
+
