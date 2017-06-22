@@ -66,3 +66,35 @@ Userの表示、作成、編集、削除を確認。
   - 4つの基本的なHTTP requestメソッド (POST/GET/PATCH/DELETE) に対応
 ![MVCex](https://github.com/shizunaito/rails-tutorial/wiki/images/REST.png)
 
+### Userリソースの欠点
+- データ検証が行われない
+- ユーザー認証が行われない
+- テストが必要な要求を満たしていない
+- レイアウトやスタイルが整っていない
+- 理解が困難
+
+## Micropostsリソース
+Micropostsリソースをscaffoldで作成。
+
+- scaffoldで生成 ```rails generate scaffold Micropost content:text user_id:integer```
+- DBの更新 ```rails db:migrate```
+- ```resources :microposts```でマイクロポスト用のURIをMicropostsコントローラ内のアクションに割り当てている  
+(Usersと同様)
+
+#### 演習
+1. bodyのid=notice部分にあったが、リロードするとなくなる
+2. 空のものができてしまう
+3. 作成できる
+
+### マイクロポストをマイクロにする
+Validationで文字制限を加える。
+- contentに140文字の字数制限を設けた。```validates :content, length: { maximum: 140 }```  
+（app/models/micropost.rb）
+
+#### 演習
+1. エラー```Content is too long (maximum is 140 characters)```
+
+### ユーザーはたくさんマイクロポストを持っている
+モデル同士を関連づける。
+- app/models/user.rb　：　```has_many :microposts```
+- app/models/micropost.rb　：　```belongs_to :user```
