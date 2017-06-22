@@ -9,3 +9,8 @@ Welcome to the rails-tutorial wiki!
 3. 最初のアプリケーション
 4. Gitによるバージョン管理
 5. デプロイする
+
+## 第2章：Toyアプリケーション
+1. アプリケーションの計画
+2. Usersリソース
+3. Micropostsリソース
