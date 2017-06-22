@@ -19,4 +19,5 @@
 ## マイクロポストのモデル設計
 user_id　：　マイクロポストとユーザーを関連づける役割
 
+![Microposts](https://github.com/shizunaito/rails-tutorial/wiki/images/Micropost-table.png)
 
