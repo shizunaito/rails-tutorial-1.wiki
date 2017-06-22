@@ -66,5 +66,3 @@ Userの表示、作成、編集、削除を確認。
   - 4つの基本的なHTTP requestメソッド (POST/GET/PATCH/DELETE) に対応
 ![MVCex](https://github.com/shizunaito/rails-tutorial/wiki/images/REST.png)
 
-#### 演習
-1. 
