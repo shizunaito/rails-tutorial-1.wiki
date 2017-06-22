@@ -117,3 +117,4 @@ UserモデルとMicropostモデルの継承階層
 ![Controller](https://github.com/shizunaito/rails-tutorial/wiki/images/Controller.png)
 
 ### アプリケーションをデプロイ
+- アプリケーションのDBを動作させるには、```heroku run rails db:migrate```が必要
