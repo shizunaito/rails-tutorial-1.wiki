@@ -50,7 +50,11 @@ Userの表示、作成、編集、削除を確認。
     - 『index, show, new, edit』アクション　：　ページに対応
     - 『create, update, destroy』アクション　：　DB上のユーザー情報を操作
 3. 実行されUserモデルに「全てのユーザーを取り出す」```User.all```と問い合わせ
+  - app/controllers/users_controller.rb
+  - indexアクションの```@users = Users.all```
 4. モデルは全てのユーザーをDBから取り出す
+  - app/models/user.rb
+  - Active Recordの継承によってDB上の全てのユーザーを返す
 5. 一覧をUserモデルからコントローラに返す
 6. Userコントローラは一覧を```@users```変数に保存し、```index```ビューに渡す
 7. indexビューが起動し、ERB(Embedded RuBy: ビューのHTMLに埋め込まれているRubyコード) を実行して HTMLを生成 (レンダリング) 
@@ -60,4 +64,7 @@ Userの表示、作成、編集、削除を確認。
   - アプリケーションを構成するコンポーネント (ユーザーやマイクロポストなど) を「リソース」としてモデル化
   - リレーショナルデータベースの作成/取得/更新/削除 (Create/Read/Update/Delete: CRUD) 操作
   - 4つの基本的なHTTP requestメソッド (POST/GET/PATCH/DELETE) に対応
+![MVCex](https://github.com/shizunaito/rails-tutorial/wiki/images/REST.png)
 
+#### 演習
+1. 
