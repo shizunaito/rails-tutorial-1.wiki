@@ -88,7 +88,9 @@ Micropostsリソースをscaffoldで作成。
 
 ### マイクロポストをマイクロにする
 Validationで文字制限を加える。
-- contentに140文字の字数制限を設けた。```validates :content, length: { maximum: 140 }```  
+- contentに140文字の字数制限を設けた。```validates :content, length: { maximum: 140 }```
+  - length　：　長さ
+  - presence　：　存在確認  
 （app/models/micropost.rb）
 
 #### 演習
@@ -98,3 +100,16 @@ Validationで文字制限を加える。
 モデル同士を関連づける。
 - app/models/user.rb　：　```has_many :microposts```
 - app/models/micropost.rb　：　```belongs_to :user```
+
+![Relation](https://github.com/shizunaito/rails-tutorial/wiki/images/relation.png)
+
+- ```rails console``` 対話的に操作することができるツール
+  - 最後に```exit```と実行してclose
+
+### 継承の階層
+UserモデルとMicropostモデルの継承階層
+- ```ActiveRecord::Base```という基本クラスを継承したことによって、作成したモデルオブジェクトはデータベースにアクセスできるようになる
+
+コントローラの継承構造
+- ```ActionController::Base```RailsのAction Packというライブラリが提供しているコントローラの基本クラス  
+モデルオブジェクトの操作や、送られてくるHTTP requestのフィルタリング、ビューをHTMLとして出力などの多彩な機能を実行できる
