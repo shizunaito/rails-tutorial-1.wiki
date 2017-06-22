@@ -11,3 +11,4 @@
 （`git push heroku hogehoge:master`でブランチからデプロイできる）
 
 ## ユーザーのモデル設計
+![Users](https://github.com/shizunaito/rails-tutorial/wiki/images/Userstable.png)
