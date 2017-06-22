@@ -42,3 +42,22 @@ Userの表示、作成、編集、削除を確認。
 
 ### MVCの挙動
 **/users にあるindexページをブラウザで開く**
+![MVCex](https://github.com/shizunaito/rails-tutorial/wiki/images/MVCex.png)
+1. URLリクエスト『/users』を送信
+2. ルーターによりUsersコントローラー内```index```アクションに割り当て
+  - ルーティング設定ファイルは```config/routes.rb```
+  - ルートのアクセスをUsersコントローラのindexアクションに指定```root users#index```
+    - 『index, show, new, edit』アクション　：　ページに対応
+    - 『create, update, destroy』アクション　：　DB上のユーザー情報を操作
+3. 実行されUserモデルに「全てのユーザーを取り出す」```User.all```と問い合わせ
+4. モデルは全てのユーザーをDBから取り出す
+5. 一覧をUserモデルからコントローラに返す
+6. Userコントローラは一覧を```@users```変数に保存し、```index```ビューに渡す
+7. indexビューが起動し、ERB(Embedded RuBy: ビューのHTMLに埋め込まれているRubyコード) を実行して HTMLを生成 (レンダリング) 
+8. コントローラがビューで生成されたHTMLを受け取り、ブラウザに返す
+
+- RESTに基づいたアクション一覧
+  - アプリケーションを構成するコンポーネント (ユーザーやマイクロポストなど) を「リソース」としてモデル化
+  - リレーショナルデータベースの作成/取得/更新/削除 (Create/Read/Update/Delete: CRUD) 操作
+  - 4つの基本的なHTTP requestメソッド (POST/GET/PATCH/DELETE) に対応
+
