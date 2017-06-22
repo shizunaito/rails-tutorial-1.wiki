@@ -109,7 +109,11 @@ Validationで文字制限を加える。
 ### 継承の階層
 UserモデルとMicropostモデルの継承階層
 - ```ActiveRecord::Base```という基本クラスを継承したことによって、作成したモデルオブジェクトはデータベースにアクセスできるようになる
+![Model](https://github.com/shizunaito/rails-tutorial/wiki/images/Model.png)
 
 コントローラの継承構造
 - ```ActionController::Base```RailsのAction Packというライブラリが提供しているコントローラの基本クラス  
 モデルオブジェクトの操作や、送られてくるHTTP requestのフィルタリング、ビューをHTMLとして出力などの多彩な機能を実行できる
+![Controller](https://github.com/shizunaito/rails-tutorial/wiki/images/Controller.png)
+
+### アプリケーションをデプロイ
