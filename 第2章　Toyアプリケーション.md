@@ -2,6 +2,9 @@
 - Railsの機能紹介のためのアプリ作成
 - scaffoldジェネレータを使う
 
+#### アプリURL
+https://s-rails-toy-app.herokuapp.com/
+
 ## アプリケーションの計画
 アプリケーション自体を作成するための準備。
 
