@@ -28,4 +28,17 @@ Usersリソースをscaffoldで作成。
 今回は ```User name:string email:string```
 - データベースをマイグレート ```rails db:migrate```
 
+### ユーザーページを探索
+Userの表示、作成、編集、削除を確認。
+
 作られたページの一覧
+![UsersUrl](https://github.com/shizunaito/rails-tutorial/wiki/images/users-url.png)
+
+#### 演習
+1. bodyの初めのpタグにあったがリロードでなくなった
+2. 名前だけで作成可能
+3. 間違ったメールアドレス(@aaa.com)で作成可能
+4. ```User was successfully destroyed.```
+
+### MVCの挙動
+**/users にあるindexページをブラウザで開く**
